@@ -1,2 +1,2 @@
 # whatsup_Development
-This repository is to develop a chat application
+This repository is to develop a chat box application
